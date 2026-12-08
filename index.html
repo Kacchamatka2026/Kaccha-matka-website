@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111"><title>कच्चा मटका | LIVE RESULT DEMO</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:#f7f7f7;background:#101010}
+*{box-sizing:border-box}body{margin:0;padding:22px 14px 40px;background:linear-gradient(180deg,#191919,#090909);min-height:100vh}
+main{max-width:520px;margin:auto}.brand{text-align:center;margin:5px 0 18px}.brand h1{font-size:30px;margin:0;font-weight:900}.tag{font-size:12px;letter-spacing:3px;color:#aaa;margin-top:4px}
+.card{background:#202020;border:1px solid #3a3a3a;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 10px 28px #0005}
+.kicker{text-align:center;color:#bbb;font-size:12px;letter-spacing:2px}.pot{width:min(290px,84vw);height:275px;position:relative;margin:4px auto 0}
+.pot svg{width:100%;height:100%;display:block}.number{position:absolute;top:57%;left:50%;transform:translate(-50%,-50%);font-size:58px;font-weight:950;color:#0875ff;text-shadow:0 1px 2px #fff;letter-spacing:3px}
+.updated{text-align:center;color:#bbb;font-size:13px}.history{display:flex;justify-content:space-between;gap:8px;padding:11px 12px;margin-top:8px;border-radius:9px;background:#090909;color:white;font-size:14px}.history b{font-size:17px;color:white}
+h2{font-size:18px;margin:0 0 12px}label{display:block;font-size:14px;margin:10px 0 6px;color:#ddd}
+input{width:100%;padding:13px;border:1px solid #555;border-radius:10px;background:#111;color:white;font-size:17px}
+button{width:100%;border:0;border-radius:10px;padding:13px;margin-top:10px;background:#1769e8;color:white;font-size:15px;font-weight:800;cursor:pointer}
+button.secondary{background:#3a3a3a}.msg{min-height:22px;color:#ddd;font-size:13px;margin:9px 0 0}.small{color:#aaa;font-size:12px;line-height:1.5}.hidden{display:none!important}
+footer{text-align:center;color:#888;font-size:11px;margin:18px 0}
+</style></head>
+<body><main>
+<header class="brand"><h1>कच्चा मटका</h1><div class="tag">LIVE RESULT · DEMO</div></header>
+<section class="card" aria-live="polite"><div class="kicker">● PUBLIC RESULT</div>
+<div class="pot" role="img" aria-label="मिट्टी के मटके के बीच में लाइव डेमो नंबर"><svg viewBox="0 0 300 280" aria-hidden="true">
+<defs><linearGradient id="clay" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#f0bd83"/><stop offset=".32" stop-color="#b96c38"/><stop offset=".7" stop-color="#85421f"/><stop offset="1" stop-color="#d08b53"/></linearGradient><linearGradient id="neck" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9b512c"/><stop offset=".45" stop-color="#e3a16a"/><stop offset="1" stop-color="#85401f"/></linearGradient><radialGradient id="shine"><stop stop-color="#fff0d5" stop-opacity=".65"/><stop offset="1" stop-color="#fff0d5" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="150" cy="260" rx="85" ry="9" fill="#000" opacity=".25"/>
+<path d="M119 47 L181 47 L187 83 Q221 105 233 151 Q248 211 207 243 Q180 263 150 263 Q120 263 93 243 Q52 211 67 151 Q79 105 113 83Z" fill="url(#clay)" stroke="#743b20" stroke-width="4"/>
+<path d="M116 47 L184 47 L180 87 Q150 99 120 87Z" fill="url(#neck)" stroke="#743b20" stroke-width="3"/>
+<path d="M113 43 Q150 32 187 43 L184 54 Q150 64 116 54Z" fill="#e0a06a" stroke="#743b20" stroke-width="4"/>
+<ellipse cx="150" cy="43" rx="35" ry="8" fill="#592b18"/><ellipse cx="150" cy="44" rx="26" ry="4" fill="#29170f"/>
+<path d="M82 139 Q150 158 218 139 M68 192 Q150 215 232 192" fill="none" stroke="#6c351d" stroke-width="3" opacity=".4"/>
+<ellipse cx="105" cy="158" rx="30" ry="67" fill="url(#shine)"/><path d="M104 92 Q83 143 91 202" stroke="#f6d0a2" stroke-width="5" opacity=".32" fill="none"/>
+</svg><div class="number" id="currentNumber">---</div></div>
+<div class="updated" id="updatedAt">अभी कोई रिजल्ट नहीं आया</div></section>
+<section class="card"><h2>रिजल्ट हिस्ट्री</h2><div id="history"><div class="history"><span>अभी कोई रिजल्ट नहीं</span><b>---</b></div></div></section>
+<section class="card"><h2>🔐 ADMIN LOGIN</h2><p class="small">रिजल्ट केवल अधिकृत एडमिन ही प्रकाशित कर सकता है।</p>
+<div id="loginPanel"><label for="password">एडमिन पासवर्ड</label><input id="password" type="password" autocomplete="current-password" placeholder="अपना एडमिन पासवर्ड"><button id="loginBtn">ADMIN LOGIN</button></div>
+<div id="adminPanel" class="hidden"><label for="resultValue">नया डेमो नंबर (00–99)</label><input id="resultValue" inputmode="numeric" maxlength="2" placeholder="जैसे 27"><button id="publishBtn">रिजल्ट पब्लिश करें</button><button class="secondary" id="logoutBtn">LOGOUT</button></div>
+<div class="msg" id="message" role="status"></div></section>
+<footer>यह बिना पैसे और बिना बाजी का सूचना/डेमो बोर्ड है। इसमें भुगतान या दांव लगाने की सुविधा नहीं है।</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function showMessage(t){$('message').textContent=t}
+function formatDate(s){return new Date(s).toLocaleString('hi-IN',{dateStyle:'medium',timeStyle:'short'})}
+async function api(url,options={}){const r=await fetch(url,{credentials:'same-origin',headers:{'Content-Type':'application/json'},...options});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(data.error||'कुछ गलत हो गया');return data}
+async function refresh(){try{const data=await api('/api/results');const rows=data.results;if(!rows.length){$('currentNumber').textContent='---';$('updatedAt').textContent='अभी कोई रिजल्ट नहीं आया';$('history').innerHTML='<div class="history"><span>अभी कोई रिजल्ट नहीं</span><b>---</b></div>';return}
+$('currentNumber').textContent=rows[0].value;$('updatedAt').textContent='अपडेट: '+formatDate(rows[0].created_at);
+$('history').innerHTML=rows.map((x,i)=>`<div class="history"><span>${i===0?'नया रिजल्ट':'रिजल्ट '+(i+1)}</span><b>${x.value}</b><span>${formatDate(x.created_at)}</span></div>`).join('');
+}catch(e){showMessage('रिजल्ट लोड नहीं हुआ: '+e.message)}}
+async function checkSession(){try{const d=await api('/api/session');$('loginPanel').classList.toggle('hidden',d.loggedIn);$('adminPanel').classList.toggle('hidden',!d.loggedIn)}catch(e){}}
+$('loginBtn').addEventListener('click',async()=>{try{await api('/api/login',{method:'POST',body:JSON.stringify({password:$('password').value})});$('password').value='';showMessage('एडमिन लॉगिन सफल।');await checkSession()}catch(e){showMessage(e.message)}});
+$('publishBtn').addEventListener('click',async()=>{try{const value=$('resultValue').value.trim();await api('/api/results',{method:'POST',body:JSON.stringify({value})});$('resultValue').value='';showMessage('रिजल्ट सफलतापूर्वक पब्लिश हुआ।');await refresh()}catch(e){showMessage(e.message)}});
+$('logoutBtn').addEventListener('click',async()=>{try{await api('/api/logout',{method:'POST'});await checkSession();showMessage('लॉगआउट हो गया।')}catch(e){showMessage(e.message)}});
+refresh();checkSession();setInterval(refresh,15000);
+</script></body></html>
